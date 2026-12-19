@@ -1,0 +1,3 @@
+# Preserve the verified PLGA source datasets byte-for-byte across platforms.
+# Their SHA-256 checksums are part of the provenance validation.
+MasterWorkbench-Streamlit/data_sources/plga_v2/**/*.csv -text
