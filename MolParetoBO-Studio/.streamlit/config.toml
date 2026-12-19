@@ -1,0 +1,15 @@
+[server]
+port = 8521
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#EF6A47"
+backgroundColor = "#F4F7F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#102A2F"
+font = "sans serif"

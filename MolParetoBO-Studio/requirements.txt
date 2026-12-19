@@ -1,0 +1,14 @@
+rdkit>=2023.9.1
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+matplotlib>=3.7
+ipywidgets>=8.0
+ipython>=8.0
+pymoo>=0.6
+python-pptx>=0.6.21
+streamlit>=1.39
+altair>=5.3
+pytest>=8.0
+meeko>=0.8,<0.9
+gemmi>=0.7

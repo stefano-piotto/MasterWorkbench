@@ -1,0 +1,36 @@
+formulation_id,drug_group,study_group,polymer_type,surfactant_type,solvent_type,process_type,polymer_MW,LA_GA,mol_MW,mol_logP,mol_TPSA,mol_melting_point,mol_Hacceptors,mol_Hdonors,drug_polymer_ratio,surfactant_concentration,aqueous_organic_ratio,pH,EE
+form-001,drug-01,study-01,PLGA-50:50,PVA,acetone,single-emulsion,20,1.0,180,0.8,35.0,70,2,0,0.05,0.5,2.0,5.5,45.45
+form-002,drug-02,study-02,PLGA-65:35,PVA,acetone,nanoprecipitation,30,1.86,191,1.02,39.5,77,3,1,0.075,1.0,2.6,6.0,48.919
+form-003,drug-03,study-03,PLGA-75:25,Poloxamer,acetone,single-emulsion,40,3.0,202,1.24,44.0,84,4,2,0.1,1.5,3.2,6.5,52.317
+form-004,drug-04,study-04,PLGA-50:50,Poloxamer,ethyl acetate,nanoprecipitation,50,1.0,213,1.46,48.5,91,5,3,0.125,2.0,3.8,7.0,55.578
+form-005,drug-05,study-05,PLGA-65:35,Tween-80,ethyl acetate,single-emulsion,60,1.86,224,1.68,53.0,98,6,0,0.15,2.5,4.4,7.5,58.654
+form-006,drug-06,study-06,PLGA-75:25,Tween-80,ethyl acetate,nanoprecipitation,70,3.0,235,1.9,57.5,105,7,1,0.175,3.0,5.0,8.0,61.516
+form-007,drug-07,study-07,PLGA-50:50,PVA,dichloromethane,single-emulsion,20,1.0,246,2.12,62.0,112,8,2,0.2,0.5,5.6,5.5,46.759
+form-008,drug-08,study-08,PLGA-65:35,PVA,dichloromethane,nanoprecipitation,30,1.86,257,2.34,66.5,119,2,3,0.225,1.0,2.0,6.0,49.201
+form-009,drug-09,study-09,PLGA-75:25,Poloxamer,dichloromethane,single-emulsion,40,3.0,268,2.56,71.0,126,3,0,0.05,1.5,2.6,6.5,55.085
+form-010,drug-10,study-10,PLGA-50:50,Poloxamer,acetone,nanoprecipitation,50,1.0,279,2.78,75.5,133,4,1,0.075,2.0,3.2,7.0,57.267
+form-011,drug-11,study-01,PLGA-65:35,Tween-80,acetone,single-emulsion,60,1.86,290,3.0,80.0,140,5,2,0.1,2.5,3.8,7.5,59.419
+form-012,drug-12,study-02,PLGA-75:25,Tween-80,acetone,nanoprecipitation,70,3.0,301,3.22,84.5,147,6,3,0.125,3.0,4.4,8.0,61.612
+form-013,drug-01,study-03,PLGA-50:50,PVA,ethyl acetate,single-emulsion,20,1.0,312,3.44,89.0,154,7,0,0.15,0.5,5.0,5.5,46.516
+form-014,drug-02,study-04,PLGA-65:35,PVA,ethyl acetate,nanoprecipitation,30,1.86,323,0.8,93.5,161,8,1,0.175,1.0,5.6,6.0,38.977
+form-015,drug-03,study-05,PLGA-75:25,Poloxamer,ethyl acetate,single-emulsion,40,3.0,334,1.02,35.0,168,2,2,0.2,1.5,2.0,6.5,47.322
+form-016,drug-04,study-06,PLGA-50:50,Poloxamer,dichloromethane,nanoprecipitation,50,1.0,345,1.24,39.5,175,3,3,0.225,2.0,2.6,7.0,50.217
+form-017,drug-05,study-07,PLGA-65:35,Tween-80,dichloromethane,single-emulsion,60,1.86,356,1.46,44.0,182,4,0,0.05,2.5,3.2,7.5,56.923
+form-018,drug-06,study-08,PLGA-75:25,Tween-80,dichloromethane,nanoprecipitation,70,3.0,180,1.68,48.5,189,5,1,0.075,3.0,3.8,8.0,60.209
+form-019,drug-07,study-09,PLGA-50:50,PVA,acetone,single-emulsion,20,1.0,191,1.9,53.0,196,6,2,0.1,0.5,4.4,5.5,46.221
+form-020,drug-08,study-10,PLGA-65:35,PVA,acetone,nanoprecipitation,30,1.86,202,2.12,57.5,70,7,3,0.125,1.0,5.0,6.0,49.695
+form-021,drug-09,study-01,PLGA-75:25,Poloxamer,acetone,single-emulsion,40,3.0,213,2.34,62.0,77,8,0,0.15,1.5,5.6,6.5,
+form-022,drug-10,study-02,PLGA-50:50,Poloxamer,ethyl acetate,nanoprecipitation,50,1.0,224,2.56,66.5,84,2,1,0.175,2.0,2.0,7.0,
+form-023,drug-11,study-03,PLGA-65:35,Tween-80,ethyl acetate,single-emulsion,60,1.86,235,2.78,71.0,91,3,2,0.2,2.5,2.6,7.5,
+form-024,drug-12,study-04,PLGA-75:25,Tween-80,ethyl acetate,nanoprecipitation,70,3.0,246,3.0,75.5,98,4,3,0.225,3.0,3.2,8.0,
+form-025,drug-01,study-05,PLGA-50:50,PVA,dichloromethane,single-emulsion,20,1.0,257,3.22,80.0,105,5,0,0.05,0.5,3.8,5.5,
+form-026,drug-02,study-06,PLGA-65:35,PVA,dichloromethane,nanoprecipitation,30,1.86,268,3.44,84.5,112,6,1,0.075,1.0,4.4,6.0,
+form-027,drug-03,study-07,PLGA-75:25,Poloxamer,dichloromethane,single-emulsion,40,3.0,279,0.8,89.0,119,7,2,0.1,1.5,5.0,6.5,
+form-028,drug-04,study-08,PLGA-50:50,Poloxamer,acetone,nanoprecipitation,50,1.0,290,1.02,93.5,126,8,3,0.125,2.0,5.6,7.0,
+form-029,drug-05,study-09,PLGA-65:35,Tween-80,acetone,single-emulsion,60,1.86,301,1.24,35.0,133,2,0,0.15,2.5,2.0,7.5,
+form-030,drug-06,study-10,PLGA-75:25,Tween-80,acetone,nanoprecipitation,70,3.0,312,1.46,39.5,140,3,1,0.175,3.0,2.6,8.0,
+form-031,drug-07,study-01,PLGA-50:50,PVA,ethyl acetate,single-emulsion,20,1.0,323,1.68,44.0,147,4,2,0.2,0.5,3.2,5.5,
+form-032,drug-08,study-02,PLGA-65:35,PVA,ethyl acetate,nanoprecipitation,30,1.86,334,1.9,48.5,154,5,3,0.225,1.0,3.8,6.0,
+form-033,drug-09,study-03,PLGA-75:25,Poloxamer,ethyl acetate,single-emulsion,40,3.0,345,2.12,53.0,161,6,0,0.05,1.5,4.4,6.5,
+form-034,drug-10,study-04,PLGA-50:50,Poloxamer,dichloromethane,nanoprecipitation,50,1.0,356,2.34,57.5,168,7,1,0.075,2.0,5.0,7.0,
+form-035,drug-11,study-05,PLGA-65:35,Tween-80,dichloromethane,single-emulsion,60,1.86,180,2.56,62.0,175,8,2,0.1,2.5,5.6,7.5,
