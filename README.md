@@ -6,6 +6,8 @@ MasterWorkbench is a public Streamlit workspace integrating three scientific too
 - **Pareto** — notebook-aligned multi-objective molecular optimisation;
 - **Polys** — contact-network, trajectory-dynamics, and symbolic-state analysis.
 
+**Public application:** [masterworkbench-unisa.streamlit.app](https://masterworkbench-unisa.streamlit.app/)
+
 The public application is deployed from `main` with this entrypoint:
 
 ```text
